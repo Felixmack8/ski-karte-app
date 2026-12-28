@@ -3,7 +3,7 @@
 Offline-Karte für den Skicircus Saalbach Hinterglemm Leogang Fieberbrunn mit Pisten, Liften und Hütten. Kein offizielles
 Angebot der Bergbahnen.
 
-**[Skikarte für Android herunterladen](https://github.com/felixmack8/ski-karte-app/raw/main/skikarte-0.3.1.apk)**
+**[Skikarte für Android herunterladen](https://github.com/felixmack8/ski-karte-app/raw/main/skikarte-0.4.0.apk)**
 
 Zum Installieren die geladene Datei antippen und erlauben, dass der Browser Apps installieren darf. Die App braucht
 Android 8 oder neuer. Spätere Versionen lädt sie selbst.
